@@ -1,0 +1,60 @@
+{
+  "platform": "Instagram",
+  "data": "SIMULATED (seeded generator, see backend/simulate.py)",
+  "n_train": 3200,
+  "n_test": 800,
+  "features": [
+    "hook_ok",
+    "hook_len",
+    "question",
+    "media",
+    "link",
+    "words_fit",
+    "hashtag_excess",
+    "caps_run",
+    "cta",
+    "lines",
+    "media_x_question"
+  ],
+  "test_r2_mlp": 0.6781189912097759,
+  "test_r2_ridge_baseline": 0.6640368420236505,
+  "test_r2_mean_baseline": 0.0,
+  "test_mse_mlp": 0.10716996741979383,
+  "history": [
+    {
+      "epoch": 0,
+      "train_mse": 0.12523860030667824,
+      "val_mse": 0.14118513758510637
+    },
+    {
+      "epoch": 25,
+      "train_mse": 0.10474158221043245,
+      "val_mse": 0.11593836863833289
+    },
+    {
+      "epoch": 50,
+      "train_mse": 0.10439476607793631,
+      "val_mse": 0.11667223939346147
+    },
+    {
+      "epoch": 75,
+      "train_mse": 0.10415381234441526,
+      "val_mse": 0.11855937504854774
+    },
+    {
+      "epoch": 100,
+      "train_mse": 0.10307008945837456,
+      "val_mse": 0.11782162597972627
+    },
+    {
+      "epoch": 125,
+      "train_mse": 0.10254625606143425,
+      "val_mse": 0.11567457898379505
+    },
+    {
+      "epoch": 149,
+      "train_mse": 0.10293671361844449,
+      "val_mse": 0.1172825639354191
+    }
+  ]
+}
